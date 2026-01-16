@@ -4,7 +4,7 @@ const route = new express.Router()
 const {
   registerUserController,
   loginUserController
-} = require("../backend/controller/userController");
+} = require("./controller/userController");
 
 route.post("/user/register", registerUserController);
 route.post("/user/login", loginUserController);
